@@ -1,0 +1,282 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #111820;
+  color: white;
+  line-height: 1.6;
+}
+
+/* head & nav */
+.head {
+  background-color: #111827;
+  color: white;
+  padding: 20px 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.f-name,
+.initial {
+  color: white;
+}
+
+.s-name {
+  color: #38dbf8;
+}
+
+.link {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+  margin: 0 20px;
+}
+
+.link a {
+  text-decoration: none;
+  color: #f4f7fc;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.link a:hover {
+  text-decoration: underline;
+  color: #38dbf8;
+}
+
+/* section */
+section {
+  padding: 60px 10%;
+}
+
+section h2 {
+  color: #38dbf8;
+  font-size: 30px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* home */
+#home,
+#about,
+#skills,
+#education,
+#contact {
+  margin: 10px 0px;
+  box-shadow: 0 5px #111827;
+}
+
+#home p {
+  font-size: 14pt;
+  line-height: 1.7;
+}
+
+.name {
+  color: #00e5ff;
+}
+
+#home .role {
+  color: #a78bfa;
+}
+
+.name,
+.role,
+.goal {
+  font-size: 18pt;
+  font-weight: bold;
+}
+
+.goal {
+  color: #38dbf8;
+}
+
+/* about */
+.about-content p {
+  font-size: 14pt;
+  line-height: 1.7;
+  margin-bottom: 10px;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/* skills */
+.skill-list {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.skill-list div {
+  background-color: #164e63;
+  width: 175px;
+  height: 150px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  border-radius: 20px;
+  font-weight: bold;
+  transition: transform 0.3s ease;
+}
+
+.skill-list div:hover {
+  transform: scale(1.08);
+  cursor: pointer;
+  box-shadow: 0px 5px #00e5ff;
+}
+
+img{
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+}
+
+/* education */
+.container{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  text-align: center;
+}
+
+.education-card{
+  background-color: transparent;
+  border: 2px solid transparent;
+  transition: transform 0.3s ease;
+  width: 350px;
+  height: 100%;
+  padding: 10px;
+  border: 2px solid #00e5ff;
+  border-radius: 15px;
+}
+
+.education-card:hover{
+  cursor: pointer;
+  transform: scale(1.03);
+  box-shadow: 2px 2px 10px 5px #164e63 ;
+}
+
+/* contact */
+
+.contact {
+  padding: 70px 10%;
+}
+
+.contact > p {
+  color: #cbd5e1;
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.form {
+  width: 100%;
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 30px;
+  background-color: #172333;
+  border: 1px solid #164e63;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+#contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-card label {
+  width: 100%;
+  margin: 0;
+  color: #f4f7fc;
+  font-weight: 600;
+}
+
+.form-card input,
+.form-card textarea {
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 13px 15px;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  outline: none;
+  background-color: #0f172a;
+  color: #f8fafc;
+  font: inherit;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.form-card input {
+  min-height: 48px;
+}
+
+.form-card textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+.form-card input::placeholder,
+.form-card textarea::placeholder {
+  color: #94a3b8;
+}
+
+.form-card input:focus,
+.form-card textarea:focus {
+  border-color: #38dbf8;
+  box-shadow: 0 0 0 3px rgba(56, 219, 248, 0.15);
+}
+
+.send-btn {
+  display: block;
+  width: 200px;
+  margin: 5px auto 0;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: #00bcd4;
+  color: #07131c;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.25s ease;
+}
+
+.send-btn:hover {
+  background-color: #38dbf8;
+  transform: translateY(-2px);
+}
+
+/* ==============================
+   Footer Section
+============================== */
+
+.foot {
+  padding: 22px 10%;
+  background-color: #0b1220;
+  border-top: 1px solid #164e63;
+  color: #cbd5e1;
+  text-align: center;
+}
+
+.foot p {
+  margin: 0;
+  font-size: 14px;
+}
